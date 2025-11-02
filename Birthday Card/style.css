@@ -1,0 +1,67 @@
+body{
+    text-align: center;
+    font-family: 'Happy Monkey',cursive;
+    background: #a2d2ff;
+    color: white; 
+    background: linear-gradient(violet, purple);
+    
+}
+
+#pic {
+    width: 150px;
+    border-radius: 50%;
+    border: 6px solid#EFB0C9;
+    margin-bottom: 10px;
+ }
+
+h1, h2, h3, h4, p{
+    text-shadow: 0px 0px 10px black;
+}
+
+#b-age {
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 6px;
+    margin: 5px 0 10px 0;
+}
+
+#b-date {
+    margin: 0;
+    background: #EFB0C9;
+    border-radius: 6px;
+    padding: 5px 10px;
+    border-bottom: 5px;
+}
+
+#header {
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+ }
+
+ .gift-hint {
+    margin-top:50px;
+}
+
+ .gift-cover {
+    background-color: blue;
+    background-image: url("ISRO-Color.png");
+    background-size: cover;
+    margin: auto auto;
+    height: 150px;
+    width : 200px;
+    border: 2px solid white;
+    border-radius: 20px;
+ }
+
+ .gift-cover:hover {
+    background-image: url("BH.webp");
+ }
+
+ h5{
+    color  :black;
+    margin-top: 50px;
+ }
+ a{
+    margin-top: 5px;
+ }
